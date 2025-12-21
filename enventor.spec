@@ -12,6 +12,11 @@ Source:         https://download.enlightenment.org/rel/apps/enventor/%{name}-%{v
 
 # Git taken from https://git.enlightenment.org/tools/enventor.git/
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 BuildRequires:	pkgconfig(efl)
 Requires:       efl
 Requires:       efl-devel
