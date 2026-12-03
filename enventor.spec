@@ -4,7 +4,7 @@
 Summary:        Enlightenment edc editor
 Name: 	        enventor
 Version:        1.0.0
-Release:        0.%{git}.1
+Release:        0.%{git}.2
 License: 	BSD
 Group: 	        Graphical desktop/Enlightenment
 URL: 	        https://www.enlightenment.org/
